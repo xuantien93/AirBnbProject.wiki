@@ -1,5 +1,5 @@
 Welcome to the AirBnbProject wiki
-
+```json
 store = {
   session: {},
   spots: {
@@ -71,3 +71,4 @@ store = {
     },
   },
 };
+```
