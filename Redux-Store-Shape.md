@@ -1,5 +1,5 @@
 Welcome to the AirBnbProject wiki
-```json
+```js
 store = {
   session: {},
   spots: {
